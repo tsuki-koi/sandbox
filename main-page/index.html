@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandbox</title>
+    <link rel="stylesheet" href="/main-page/assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="left">
+                <div class="nav-btn demo"><a href="#">Demos</a><i class="fa-solid fa-angle-down"></i></div>
+                <!-- <div class="demo-dd">
+                    <img src="/main-page/assets/img/demo.jpg" alt="">                    
+                    <img src="/main-page/assets/img/demo2.jpg" alt="">
+                    <img src="/main-page/assets/img/demo3.jpg" alt="">
+                    <img src="/main-page/assets/img/demo.jpg" alt="">                    
+                    <img src="/main-page/assets/img/demo2.jpg" alt="">
+                    <img src="/main-page/assets/img/demo3.jpg" alt="">
+                    <img src="/main-page/assets/img/demo.jpg" alt="">                    
+                    <img src="/main-page/assets/img/demo2.jpg" alt="">
+                    <img src="/main-page/assets/img/demo3.jpg" alt="">
+                    <img src="/main-page/assets/img/demo.jpg" alt="">                    
+                    <img src="/main-page/assets/img/demo2.jpg" alt="">
+                    <img src="/main-page/assets/img/demo3.jpg" alt="">
+                    <img src="/main-page/assets/img/demo.jpg" alt="">                    
+                    <img src="/main-page/assets/img/demo2.jpg" alt="">
+                    <img src="/main-page/assets/img/demo3.jpg" alt="">
+                    <img src="/main-page/assets/img/demo.jpg" alt="">                    
+                    <img src="/main-page/assets/img/demo2.jpg" alt="">
+                    <img src="/main-page/assets/img/demo3.jpg" alt="">
+
+                </div> -->
+                <div class="nav-btn"><a href="#">Pages</a><i class="fa-solid fa-angle-down"></i></div>
+                <!-- <div class="pages-dd">
+                    <div class="dd-btn">Services</div>
+                    <div class="dd-btn">About</div>
+                    <div class="dd-btn">Shop</div>
+                    <div class="dd-btn">Contact</div>
+                    <div class="dd-btn">Career</div>
+                    <div class="dd-btn">Utility</div>
+                    <div class="dd-btn">Pricing</div>
+                    <div class="dd-btn">One Page</div>
+                </div> -->
+                <div class="nav-btn"><a href="#">Projects</a><i class="fa-solid fa-angle-down"></i></div>
+                <!-- <div class="projects-dd">
+                    <div class="column">
+                        <h2>Project Pages</h2>
+                        <div class="dd-btn">Project Pages I</div>
+                        <div class="dd-btn">Project Pages II</div>
+                        <div class="dd-btn">Project Pages III</div>
+                        <div class="dd-btn">Project Pages IV</div>
+                    </div>
+                    <div class="column">
+                        <h2>Single Projects</h2>
+                        <div class="dd-btn">Single Projects I</div>
+                        <div class="dd-btn">Single Projects II</div>
+                        <div class="dd-btn">Single Projects III</div>
+                        <div class="dd-btn">Single Projects IV</div>
+                    </div>
+                </div> -->
+            </div>
+            <div class="logo">
+                <a href="#"><img src="/main-page/assets/img/logo-light.png" alt=""></a>
+            </div>
+            <div class="right">
+                <div class="nav-btn"><a href="#">Blog</a><i class="fa-solid fa-angle-down"></i></div>
+                <!-- <div class="blog-dd">
+                    <div class="dd-btn">Blog without Sidebar</div>
+                    <div class="dd-btn">Blog with Sidebar</div>
+                    <div class="dd-btn">Blog with Left Sidebar</div>
+                    <div class="dd-btn">Blog Posts</div>
+                </div> -->
+                <div class="nav-btn"><a href="#">Blocks</a><i class="fa-solid fa-angle-down"></i></div>
+                <div class="nav-btn"><a href="#">Documentation</a><i class="fa-solid fa-angle-down"></i></div>
+            </div>
+            <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+            <button id="theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+            <select id="langSelect" onchange="changeLang()">
+                <option value="en">ENG</option>
+                <option value="az">AZE</option>
+            </select>
+            <button id="login-btn"><a href="/login-page/index.html" target="_self">Log In</a></button>
+        </div>
+    </header>
+
+
+    <div class="main-container">
+        <section class="main-screen">
+            <h2>We bring solutions to make life easier</h2>
+            <p>We are a creative company that focuses on long term relationships with customers.</p>
+            <button>Read More</button>
+        </section>
+
+
+        <section class="features">
+            <div class="card">
+                <i class="fa-solid fa-file-lines" style="color: palevioletred;"></i>
+                <h2>Content Marketing</h2>
+                <p>Nulla vitae elit libero, a pharetra augue. Donec id elit non mi porta gravida at eget metus cras justo.</p>
+                <button style="color: palevioletred;"><span>Learn More </span><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-people-group" style="color: mediumpurple;"></i>
+                <h2>Social Engagement</h2>
+                <p>Nulla vitae elit libero, a pharetra augue. Donec id elit non mi porta gravida at eget metus cras justo.</p>
+                <button style="color: mediumpurple;"><span>Learn More </span><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="card">
+                <i class="fa-regular fa-lightbulb" style="color: orange;"></i>
+                <h2>Identity & Branding</h2>
+                <p>Nulla vitae elit libero, a pharetra augue. Donec id elit non mi porta gravida at eget metus cras justo.</p>
+                <button style="color: orange;"><span>Learn More </span><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-box" style="color: mediumaquamarine;"></i>
+                <h2>Product Design</h2>
+                <p>Nulla vitae elit libero, a pharetra augue. Donec id elit non mi porta gravida at eget metus cras justo.</p>
+                <button style="color: mediumaquamarine;"><span>Learn More </span><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+
+        <section class="reasons">
+            <div class="text">
+                <p class="gray">WHY CHOOSE SANDBOX?</p>
+                <h2 class="darkgray">Here are a few reasons why our customers choose Sandbox.</h2>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-users" style="color: palevioletred;"></i>
+                    <div>
+                        <h2>Collect Ideas</h2>
+                        <p>Duis mollis commodo luctus curcus commodo tortor mauris.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-chart-pie" style="color: mediumpurple"></i>
+                    <div>
+                        <h2>Data Analysis</h2>
+                        <p>Duis mollis commodo luctus curcus commodo tortor mauris.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-box" style="color: mediumaquamarine;"></i>
+                    <div>
+                        <h2>Finalize Product</h2>
+                        <p>Duis mollis commodo luctus curcus commodo tortor mauris.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="ideas">
+            <div class="photo"><img src="/main-page/assets/img/guys.jpg" alt=""></div>
+            <div class="text">
+                <h2>Collect Ideas</h2>
+                <p style="margin: 20px 0;">Etiam porta sem malesuada magna mollis euismod. Donec ullamcorper nulla non metus auctor fringilla. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Nullam quis risus eget urna.</p>
+                <p><i class="fa-solid fa-check"></i>Aenean eu leo quam. Pellentesque ornare.</p>
+                <p><i class="fa-solid fa-check"></i>Nullam quis risus eget mollis ornare.</p>
+                <p><i class="fa-solid fa-check"></i>Donec id elit non mi porta gravida at eget.</p>
+                <button>Learn More</button>
+            </div>
+        </section>
+
+        <section class="time-money">
+            <div class="text">
+                <p class="gray">SAVE TIME AND MONEY</p>
+                <h2 class="darkgray">Save your time and money by choosing our professional team.</h2>
+            </div>
+            <div class="charts">
+                <div class="chart">
+                    <h2>95%</h2>
+                    <p>Customer Satisfaction</p>
+                </div>
+                <div class="chart">
+                    <h2>80%</h2>
+                    <p>Increased Revenue</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <div class="photo"><img src="/main-page/assets/img/guys.jpg" alt=""></div>
+            <div class="text">
+                <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                <p>"Doloremque deleniti maiores rerum labore minima, tenetur non voluptas autem voluptatibus sit! Nostrum, deserunt."</p>
+                <h2>Coriss Ambady</h2>
+                <h3>Financial Analyst</h3>
+            </div>
+        </section>
+
+        <section class="projects">
+            <div class="text">
+                <p class="gray">LATEST PROJECTS</p>
+                <h2 class="darkgray">Check out some of our awesome projects with creative ideas and great design.</h2>
+            </div>
+            <div class="slider">
+                <div class="card">
+                    <img src="/main-page/assets/img/project1.jpg" alt="">
+
+                    <h2>Cras Fermentum Sem</h2>
+                    <p>STATIONARY</p>
+                </div>
+                <div class="card">
+                    <img src="/main-page/assets/img/project2.jpg" alt="">
+                    <h2>Mollis Ipsum Mattis</h2>
+                    <p>MAGAZINE, BOOK</p>
+                </div>
+                <div class="card">
+                    <img src="/main-page/assets/img/project3.jpg" alt="">
+                    <h2>Ipsum Ultricies Curcus</h2>
+                    <p>PACKAGING</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="solutions">
+            <div class="photos">
+                <div class="top"><img src="/main-page/assets/img/sol1.jpg" alt=""></div>
+                <div class="b-left"><img src="/main-page/assets/img/sol2.jpg" alt=""></div>
+                <div class="b-right"><img src="/main-page/assets/img/sol3.jpg" alt=""></div>
+            </div>
+            <div class="text">
+                <p class="gray">WHAT MAKES US DIFFERENT?</p>
+                <h2 class="darkgray">We bring solutions to make life easier for our customers.</h2>
+                <div class="cards">
+                    <div class="card">
+                        <i class="fa-solid fa-lightbulb" style="color: palevioletred;"></i>
+                        <div class="text">
+                            <h2>Creativity</h2>
+                            <p>Curabitur blandit lacus porttitor ridiculus mus.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <i class="fa-solid fa-people-group" style="color: mediumpurple;"></i>
+                        <div class="text">
+                            <h2>Innovative Thinking</h2>
+                            <p>Curabitur blandit lacus porttitor ridiculus mus.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <i class="fa-solid fa-puzzle-piece" style="color: orange;"></i>
+                        <div class="text">
+                            <h2>Rapid Solutions</h2>
+                            <p>Curabitur blandit lacus porttitor ridiculus mus.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <i class="fa-solid fa-headphones-simple" style="color: mediumaquamarine;"></i>
+                        <div class="text">
+                            <h2>Top-Notch Support</h2>
+                            <p>Curabitur blandit lacus porttitor ridiculus mus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="join">
+            <p>JOIN OUR COMMUNITY</p>
+            <h2>We are trusted by over 5000+ clients. Join them now and grow your business.</h2>
+            <button>Get Started</button>
+        </section>
+
+
+        <footer>
+            <div class="column logo">
+                <div class="logo-img"><img src="/main-page/assets/img/logo-dark.png" alt=""></div>
+                <div>
+                    <p>© 2024 Sandbox.<br>All rights reserved.</p>
+                </div>
+                <div class="socials">
+                    <i class="fa-brands fa-twitter" style="color: lightskyblue;"></i>
+                    <i class="fa-brands fa-facebook-f" style="color: dodgerblue;"></i>
+                    <i class="fa-brands fa-tiktok" style="color: mediumvioletred;"></i>
+                    <i class="fa-brands fa-instagram" style="color: deeppink;"></i>
+                    <i class="fa-brands fa-youtube" style="color: crimson;"></i>
+                </div>
+            </div>
+            <div class="column address">
+                <h2>Get in Touch</h2>
+                <p>Moonshine St. 14/05<br>Light City, London,<br>United Kingdom</p>
+                <p>info@email.com<br>00 (123) 456 78 90</p>
+            </div>
+            <div class="column nav">
+                <h2>Learn More</h2>
+                <div class="nav-btn"><a href="#">About Us</a></div>
+                <div class="nav-btn"><a href="#">Our Story</a></div>
+                <div class="nav-btn"><a href="#">Projects</a></div>
+                <div class="nav-btn"><a href="#">Terms of USe</a></div>
+                <div class="nav-btn"><a href="#">Privacy Policy</a></div>
+            </div>
+            <div class="column email">
+                <h2>Our Newsletter</h2>
+                <p>Subscribe to our newsletter to get our news & deals delivered to you.</p>
+                <div class="form">
+                    <input type="email" placeholder="Email Address">
+                    <button>Join</button>
+                </div>
+            </div>
+
+        </footer>
+    </div>
+
+    <script defer src="/main-page/script.js"></script>
+</body>
+</html>

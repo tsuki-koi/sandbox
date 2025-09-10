@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandbox Account</title>
+    <link rel="stylesheet" href="/login-page/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+<body>
+    <div class="main-screen">
+        <button id="theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+        <div class="welcome">
+            <a href="/main-page/index.html"><img src="/main-page/assets/img/logo-light.png" alt=""></a>
+            <h2>Welcome<br>Back!</h2>
+        </div>
+        <div class="form">
+            <div class="login">
+                <h2>Login</h2>
+                <p>Welcome back! <br>Please login to your account.</p>
+                <label for="#username">Username</label>
+                <input type="text" placeholder="Username" id="username">
+                <div class="password-con">
+                    <label for="#password">Password</label>
+                    <input type="password" placeholder="Password" id="password" maxlength="30">
+                    <img src="/login-page/assets/eye-closed.png" alt="" class="closed">
+                    <img src="/login-page/assets/eye-open.png" alt="" class="open">
+                </div>
+                <div class="remember">
+                    <div class="checkbox">
+                        <input type="checkbox">
+                        <span>Remember Me</span>
+                    </div>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button>Login</button>
+                <div class="account">
+                    <span>Don't have an account?</span>
+                    <a href="#" id="signup-btn">Sign Up</a>
+                </div>
+            </div>
+            <div class="sign-up">
+                <h2>Sign Up</h2>
+                <p>Create an account and start your journey!</p>
+                <label for="#email">Email Address</label>
+                <input type="email" placeholder="Email Address" id="email">
+                <div class="password-con">
+                    <label for="#pw1">Password</label>
+                    <input type="password" placeholder="Password" id="pw1" maxlength="30">
+                    <img src="/login-page/assets/eye-closed.png" alt="" class="closed">
+                    <img src="/login-page/assets/eye-open.png" alt="" class="open">
+                </div>
+                <div class="password-con">
+                    <label for="#pw2">Confirm Password</label>
+                    <input type="password" placeholder="Confirm Password" id="pw2" maxlength="30">
+                    <img src="/login-page/assets/eye-closed.png" alt="" class="closed">
+                    <img src="/login-page/assets/eye-open.png" alt="" class="open">
+                </div>
+                <div class="checkbox">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</label>
+                </div>
+                <button>Sign Up</button>
+                <div class="account">
+                    <span>Already have an account?</span>
+                    <a href="#" id="login-btn">Log In</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="/login-page/script.js"></script>
+</body>
+</html>

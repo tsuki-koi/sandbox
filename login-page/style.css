@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Urbanist', sans-serif;
+}
+
+:root {
+    --bg-color: #fff;
+    --text: rgb(52, 63, 82);
+    --light-text: rgb(96, 105, 123);
+    --bg-img: url(/main-page/assets/img/bg.png);
+    --white: #fff;
+    --color: palevioletred;
+}
+
+.dark {
+    --bg-color: rgb(52, 63, 82);
+    --text: rgb(209, 217, 233);
+    --light-text: rgb(186, 195, 212);
+    --bg-img: url(/main-page/assets/img/bg-dark.png);
+    --white: rgb(221, 227, 237);
+    --color: mediumpurple;
+}
+
+body {
+    background-color: var(--bg-color);
+}
+
+.main-screen {
+    position: relative;
+    display: flex;
+    height: 100vh;
+
+    #theme {
+        position: absolute;
+        right: 45px;
+        top: 40px;
+        background: none;
+        border: 0;
+        i {
+            color: var(--color);
+            font-size: 30px;
+            width: 30px;
+        }
+        .fa-moon {
+            display: block;
+        }
+        .fa-sun {
+            display: none;
+        }
+    }
+
+    #language {
+        position: absolute;
+        right: 30px;
+        top: 100px;
+        background: none;
+        border: 0;
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--color);
+        option {
+            background-color: var(--bg-color);
+            color: var(--text);
+        }
+    }
+
+    .welcome {
+        width: 70%;
+        background-image: var(--bg-img);
+        background-size: cover;
+        background-repeat: no-repeat;
+        color: var(--white);
+        font-size: 80px;
+        align-content: center;
+        padding: 0 100px;
+        img {
+            position: absolute;
+            left: 100px;
+            top: 100px;
+        }
+    }
+
+    .form {
+        position: absolute;
+        right: 150px;
+        top: 40px;
+        width: 30%;
+        border-radius: 50px;
+        background-color: var(--bg-color);
+        color: var(--text);
+        box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+        padding: 50px;
+        font-size: 18px;
+        h2 {
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--color);
+        }
+        p {
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+        a {
+            text-decoration: none;
+            font-weight: 600;
+            color: var(--color);
+            transition: transform 0.2s ease;
+        }
+
+        input {
+            height: 50px;
+            border-radius: 10px;
+            border: 1px solid rgb(181, 181, 181);
+            font-size: 18px;
+            padding: 0 15px;
+            margin-top: 10px;
+            background-color: var(--white);
+        }
+
+        label {
+            margin-top: 20px;
+        }
+        button {
+            border: 0;
+            height: 50px;
+            font-size: 20px;
+            font-weight: 600;
+            border-radius: 10px;
+            background-color: var(--color);
+            color: #fff;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .checkbox {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            input {
+                width: 20px;
+                margin: 0;
+            }
+        }
+
+        .password-con {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            img {
+                position: absolute;
+                top: 65px;
+                right: 15px;
+                width: 30px;
+                opacity: 0.5;
+            }
+            .open {
+                display: none;
+            }
+            .closed {
+                display: block;
+            }
+        }
+
+
+        .account {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .login {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            .remember {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                margin-bottom: 20px;
+            }
+        }
+
+        .sign-up {
+            display: none;
+            flex-direction: column;
+            button {
+                margin-top: 20px;
+            }
+        }
+    }       
+}
